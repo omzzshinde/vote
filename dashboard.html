@@ -1,0 +1,23 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233e">
+  <title>My Account | Re-Defining the Future of Digital Voting</title>
+  <style>
+    :root{--navy:#10233e;--blue:#1d5fc4;--ink:#18283e;--muted:#64748b;--line:#dbe3ee;--bg:#f2f6fb;--green:#16815c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}.topbar{background:var(--navy);color:#fff}.topbar-inner{max-width:1060px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:800;line-height:1.25}.brand small{display:block;color:#bdcbe0;font-size:11px;font-weight:500;margin-top:3px}.logout{border:1px solid #ffffff55;background:transparent;color:white;border-radius:8px;padding:9px 13px;font:700 13px system-ui;cursor:pointer}.wrap{max-width:920px;padding:30px 20px 55px;margin:auto}.eyebrow{color:var(--blue);font-size:11px;letter-spacing:.13em;font-weight:800;text-transform:uppercase}.intro h1{margin:5px 0;font-size:clamp(27px,5vw,36px);letter-spacing:-.03em}.intro p{margin:0;color:var(--muted)}.notice{margin:22px 0;padding:13px 15px;border:1px solid #f3dda0;border-radius:10px;background:#fff9e9;color:#775b12;font-size:13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.tile,.status-card{background:white;border:1px solid #e2e9f1;border-radius:14px;padding:18px}.tile-label{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.09em}.tile-value{margin-top:6px;font-size:17px;font-weight:700;overflow-wrap:anywhere}.status-card{margin-top:15px}.status-line{display:flex;align-items:center;gap:10px;font-weight:750}.dot{width:10px;height:10px;border-radius:50%;background:#e5a927;box-shadow:0 0 0 4px #e5a92722}.status-copy{margin:7px 0 0;color:var(--muted);font-size:13px}.back{display:inline-block;margin-top:20px;color:var(--blue);font-weight:750;text-decoration:none;font-size:13px}.message{margin:0 0 15px;color:#a12632;font-size:13px}.loading{padding:28px 0;color:var(--muted)}@media(max-width:620px){.wrap{padding:24px 14px}.grid{grid-template-columns:1fr}.topbar-inner{padding:13px 15px}.brand{font-size:13px;max-width:245px}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><div class="brand">Re-Defining the Future of Digital Voting<small>Account dashboard · learning demo</small></div><button class="logout" id="logoutButton" type="button">Sign out</button></div></header>
+  <main class="wrap">
+    <div class="eyebrow">Your account</div>
+    <div class="intro"><h1 id="welcome">Loading your account…</h1><p>Review the details saved in this local demo.</p></div>
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+    <div id="profile" class="loading">Loading account details…</div>
+    <a class="back" href="/">← Back to registration</a>
+  </main>
+  <script src="/static/dashboard.js" defer></script>
+</body>
+</html>
